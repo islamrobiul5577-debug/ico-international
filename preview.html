@@ -1,0 +1,894 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ICO INTERNATIONAL | Hajj, Umrah & Travel</title>
+<meta name="description" content="ICO INTERNATIONAL - Hajj, Umrah, visa assistance, air ticketing and international travel services in Bangladesh.">
+
+<style>
+/* =================================
+   CUSTOMIZE YOUR WEBSITE HERE
+================================= */
+
+:root {
+    --primary: #073d32;
+    --secondary: #0b5947;
+    --gold: #d6b56d;
+    --light: #f7f8f5;
+    --dark: #14231e;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+    background: var(--light);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    background: var(--primary);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    background: var(--gold);
+    color: var(--primary);
+    padding: 11px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    color: white;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+      linear-gradient(90deg, rgba(3,35,28,.93), rgba(3,35,28,.45)),
+      url("https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=2000&q=85")
+      center/cover;
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 100px 0;
+}
+
+.hero-label {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #e4e8e5;
+    font-size: 17px;
+    max-width: 560px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 5px;
+    background: var(--gold);
+    color: var(--primary);
+    font-weight: bold;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+    margin-left: 10px;
+}
+
+/* SECTION COMMON */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: var(--secondary);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: var(--primary);
+}
+
+.section-heading p {
+    color: #777;
+}
+
+/* SERVICES */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    padding: 30px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    color: var(--primary);
+    margin: 12px 0 20px;
+}
+
+.about-text p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* PACKAGES */
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 24px;
+}
+
+.package-content h3 {
+    color: var(--primary);
+    font-size: 21px;
+}
+
+.package-content p {
+    color: #777;
+    margin: 12px 0;
+}
+
+.price {
+    color: var(--secondary);
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.package-content .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* WHY CHOOSE US */
+
+.why {
+    background: var(--primary);
+    color: white;
+}
+
+.why .section-heading h2 {
+    color: white;
+}
+
+.why .section-heading p {
+    color: #ccd8d2;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.why-item {
+    padding: 20px;
+}
+
+.why-item h3 {
+    color: var(--gold);
+    margin: 12px 0;
+}
+
+/* CONTACT */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.contact-info h2 {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.contact-form {
+    background: var(--light);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+}
+
+/* FOOTER */
+
+footer {
+    background: #042c24;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+footer p, footer a {
+    color: #c4d0cb;
+    display: block;
+    margin-bottom: 9px;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid #315349;
+    padding-top: 20px;
+    text-align: center;
+    color: #b6c5be;
+    font-size: 13px;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    background: #25d366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    z-index: 999;
+    box-shadow: 0 5px 20px #0003;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 850px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: var(--primary);
+        padding: 25px;
+        flex-direction: column;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .services-grid,
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .packages-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .services-grid,
+    .packages-grid,
+    .why-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+<div class="container navbar">
+
+    <a href="#" class="logo">
+        ICO INTERNATIONAL
+        <span>HAJJ • UMRAH • TRAVEL</span>
+    </a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#services" onclick="closeMenu()">Services</a></li>
+        <li><a href="#packages" onclick="closeMenu()">Packages</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        <li><a href="#contact" class="nav-btn" onclick="closeMenu()">Get a Quote</a></li>
+    </ul>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+    <div class="hero-content">
+
+        <div class="hero-label">YOUR TRUSTED TRAVEL PARTNER</div>
+
+        <h1>
+            Your Journey,<br>
+            Our <span>Responsibility.</span>
+        </h1>
+
+        <p>
+            Experience a comfortable and organized journey with
+            ICO INTERNATIONAL. Your travel partner for Hajj,
+            Umrah and international travel services.
+        </p>
+
+        <a href="#packages" class="btn">Explore Packages →</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+
+    </div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+
+    <div class="section-heading">
+        <small>WHAT WE OFFER</small>
+        <h2>Our Services</h2>
+        <p>Travel solutions designed around your journey.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon">🕋</div>
+            <h3>Hajj Packages</h3>
+            <p>Guidance and travel arrangements for your Hajj journey.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🤲</div>
+            <h3>Umrah Packages</h3>
+            <p>Explore Umrah travel options for individuals and families.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">✈️</div>
+            <h3>Air Ticketing</h3>
+            <p>Flight booking assistance for domestic and international travel.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3>Visa Assistance</h3>
+            <p>Travel documentation and visa application assistance.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="container about-grid">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1000&q=85"
+             alt="Holy Kaaba in Makkah">
+    </div>
+
+    <div class="about-text">
+        <small>ABOUT OUR COMPANY</small>
+        <h2>Welcome to ICO INTERNATIONAL</h2>
+
+        <p>
+            ICO INTERNATIONAL is a travel agency based in Bangladesh,
+            focused on Hajj, Umrah and international travel services.
+        </p>
+
+        <p>
+            Our goal is to help travelers plan their journeys with
+            clear information, personal assistance and organized
+            travel arrangements.
+        </p>
+
+        <a href="#contact" class="btn">Talk to Our Team</a>
+    </div>
+
+</div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+<div class="container">
+
+    <div class="section-heading">
+        <small>EXPLORE YOUR JOURNEY</small>
+        <h2>Our Travel Packages</h2>
+        <p>Find a travel option that suits your plans and budget.</p>
+    </div>
+
+    <div class="packages-grid">
+
+        <!-- PACKAGE 1 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=900&q=80"
+                 alt="Kaaba">
+            <div class="package-content">
+                <h3>Economy Umrah</h3>
+                <p>Affordable Umrah travel option with planned arrangements.</p>
+                <div class="price">Contact for Price</div>
+                <a href="#contact" class="btn">Inquire Now</a>
+            </div>
+        </div>
+
+        <!-- PACKAGE 2 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=80"
+                 alt="Makkah">
+            <div class="package-content">
+                <h3>Standard Umrah</h3>
+                <p>A comfortable travel option for individuals and families.</p>
+                <div class="price">Contact for Price</div>
+                <a href="#contact" class="btn">Inquire Now</a>
+            </div>
+        </div>
+
+        <!-- PACKAGE 3 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=900&q=80"
+                 alt="Islamic architecture">
+            <div class="package-content">
+                <h3>Premium Umrah</h3>
+                <p>A premium travel option with arrangements tailored to your needs.</p>
+                <div class="price">Contact for Price</div>
+                <a href="#contact" class="btn">Inquire Now</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+<div class="container">
+
+    <div class="section-heading">
+        <small>WHY ICO INTERNATIONAL</small>
+        <h2>Travel With Confidence</h2>
+        <p>We aim to make your travel planning simple and clear.</p>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-item">
+            <div class="service-icon">🤝</div>
+            <h3>Personal Support</h3>
+            <p>Assistance throughout your planning process.</p>
+        </div>
+
+        <div class="why-item">
+            <div class="service-icon">📋</div>
+            <h3>Clear Information</h3>
+            <p>Understand your travel options and arrangements.</p>
+        </div>
+
+        <div class="why-item">
+            <div class="service-icon">🕋</div>
+            <h3>Umrah Guidance</h3>
+            <p>Travel planning support for your spiritual journey.</p>
+        </div>
+
+        <div class="why-item">
+            <div class="service-icon">🌐</div>
+            <h3>Travel Solutions</h3>
+            <p>Support for different international travel needs.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+
+    <div class="section-heading">
+        <small>GET IN TOUCH</small>
+        <h2>Plan Your Journey With Us</h2>
+        <p>Send us an inquiry. Our team can help you with your travel plans.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+            <h2>Contact ICO INTERNATIONAL</h2>
+
+            <p>📍 <strong>Office:</strong> Purana Paltan, Dhaka, Bangladesh</p>
+
+            <p>📞 <strong>Phone:</strong> +880 1XXXXXXXXX</p>
+
+            <p>✉️ <strong>Email:</strong> your-email@example.com</p>
+
+            <p>🕒 <strong>Office Hours:</strong> Add your office hours</p>
+
+            <p>
+                Have questions about Hajj, Umrah, visas or air tickets?
+                Contact our team for information.
+            </p>
+        </div>
+
+        <form class="contact-form" onsubmit="sendInquiry(event)">
+
+            <input type="text" id="name"
+                   placeholder="Your Full Name" required>
+
+            <input type="tel" id="phone"
+                   placeholder="Your Phone Number" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email Address">
+
+            <select id="service" required>
+                <option value="">Select a Service</option>
+                <option>Hajj Package</option>
+                <option>Umrah Package</option>
+                <option>Air Ticket</option>
+                <option>Visa Assistance</option>
+                <option>International Tour</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="message"
+                      placeholder="Tell us about your travel plans"></textarea>
+
+            <button type="submit" class="btn">
+                Send Inquiry via WhatsApp →
+            </button>
+
+        </form>
+
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+
+    <div class="footer-content">
+
+        <div>
+            <h3>ICO INTERNATIONAL</h3>
+            <p>
+                Your trusted travel partner for Hajj, Umrah
+                and international travel services in Bangladesh.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Our Services</a>
+            <a href="#packages">Packages</a>
+        </div>
+
+        <div>
+            <h3>Our Services</h3>
+            <a href="#packages">Hajj</a>
+            <a href="#packages">Umrah</a>
+            <a href="#services">Air Ticketing</a>
+            <a href="#services">Visa Assistance</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span> ICO INTERNATIONAL.
+        All Rights Reserved.
+    </div>
+
+</div>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp"
+   href="https://wa.me/8801XXXXXXXXX"
+   target="_blank">
+   WhatsApp Us
+</a>
+
+<script>
+
+/* =================================
+   CUSTOMIZE WHATSAPP NUMBER HERE
+   Bangladesh format: 8801XXXXXXXXX
+================================= */
+
+const WHATSAPP_NUMBER = "8801XXXXXXXXX";
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navLinks").classList.remove("active");
+}
+
+function sendInquiry(event) {
+    event.preventDefault();
+
+    if (WHATSAPP_NUMBER === "8801XXXXXXXXX") {
+        alert("Please add your real WhatsApp number in the code first.");
+        return;
+    }
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const email = document.getElementById("email").value;
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value;
+
+    const text = `
+ICO INTERNATIONAL - Customer Inquiry
+
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+Service: ${service}
+Message: ${message}
+`;
+
+    const url = "https://wa.me/" + WHATSAPP_NUMBER +
+                "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
+}
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
